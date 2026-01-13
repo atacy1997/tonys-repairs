@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tony's Repairs</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: #0b3c5d;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    section {
+      padding: 30px 20px;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      margin-top: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    }
+    h2 {
+      color: #0b3c5d;
+    }
+    ul {
+      line-height: 1.8;
+    }
+    .contact {
+      background: #eaf2f8;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 15px;
+      margin: 5px 5px 0 0;
+      background: #25D366;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .email-btn {
+      background: #0b3c5d;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      background: #0b3c5d;
+      color: white;
+      font-size: 14px;
+    }
+    .highlight {
+      background: #fff3cd;
+      border-left: 5px solid #f0ad4e;
+      padding: 15px;
+      margin-top: 15px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Tony's Repairs</h1>
+  <p>Professional Repairs for Trucks, Machinery & Marine Engines</p>
+</header>
+
+<section>
+  <h2>About Us</h2>
+  <p>
+    At <strong>Tony's Repairs</strong>, we specialize in repairing and maintaining heavy-duty equipment.
+    We provide fast, reliable, and professional on-site solutions to keep your machines running.
+  </p>
+
+  <div class="highlight">
+    <strong>Advanced Diagnostics:</strong><br>
+    We have professional diagnostic tools that cover <strong>ALL brands</strong>, including
+    <strong>ORIGINAL VOLVO, CAT, PERKINS & ISUZU</strong> diagnostic systems.
+  </div>
+</section>
+
+<section>
+  <h2>What We Do</h2>
+  <ul>
+    <li>Truck Repairs</li>
+    <li>Heavy Machinery Repairs</li>
+    <li>Agriculture Machinery Repairs</li>
+    <li>Marine Engine Repairs</li>
+    <li>Hydraulic Systems Repairs</li>
+    <li>ECU Tuning & Cloning</li>
+    <li>Power Increase & Fuel Economy Solutions</li>
+    <li>On-site Repairs at Your Job Location</li>
+  </ul>
+</section>
+
+<section class="contact">
+  <h2>Contact Us</h2>
+
+  <p><strong>Company:</strong> Tony's Repairs</p>
+
+  <p><strong>Anthony Zammit</strong><br>
+     📞 00356 9909 7635</p>
+  <a class="btn" href="https://wa.me/35699097635" target="_blank">WhatsApp Anthony</a>
+
+  <p style="margin-top:15px;"><strong>Cledwyn Zammit</strong><br>
+     📞 00356 9946 7253</p>
+  <a class="btn" href="https://wa.me/35699467253" target="_blank">WhatsApp Cledwyn</a>
+
+  <p style="margin-top:20px;">
+    <strong>Email:</strong><br>
+    📧 tonyrepairs37@yahoo.com
+  </p>
+  <a class="btn email-btn" href="mailto:tonyrepairs37@yahoo.com">Send Email</a>
+
+  <p style="margin-top:20px;">
+    <strong>Location:</strong><br>
+    Plot 34, Triq it-Tengħud tax-Xagħri<br>
+    Mosta, Malta
+  </p>
+
+  <a class="btn email-btn" 
+     href="https://www.google.com/maps/search/?api=1&query=Plot+34+Triq+it-Tenghud+tax-Xaghri+Mosta+Malta" 
+     target="_blank">
+     Open in Google Maps
+  </a>
+</section>
+
+<footer>
+  © 2026 Tony's Repairs — All Rights Reserved
+</footer>
+
+</body>
+</html>
